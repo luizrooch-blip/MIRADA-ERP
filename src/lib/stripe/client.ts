@@ -1,0 +1,22 @@
+import Stripe from 'stripe';
+
+let stripeInstance: Stripe | null = null;
+
+export function isStripeConfigured(): boolean {
+  const key = process.env.STRIPE_SECRET_KEY;
+  return Boolean(key && (key.startsWith('sk_test_') || key.startsWith('sk_live_')));
+}
+
+export function getStripeClient(): Stripe | null {
+  if (!isStripeConfigured()) {
+    return null;
+  }
+
+  if (!stripeInstance) {
+    stripeInstance = new Stripe(process.env.STRIPE_SECRET_KEY!, {
+      typescript: true,
+    });
+  }
+
+  return stripeInstance;
+}

@@ -1,0 +1,70 @@
+{
+  "tenants": [
+    {
+      "id": "tenant_atelie_sagrado",
+      "name": "Ateliê Sagrado",
+      "slug": "matriz",
+      "document": "12.345.678/0001-90",
+      "razaoSocial": "Ateliê Sagrado Arte Sacra LTDA",
+      "nomeFantasia": "Ateliê Sagrado",
+      "email": "contato@ateliesagrado.com.br",
+      "phone": "(11) 98765-4321",
+      "address": "Rua das Flores, 120 - Centro, São Paulo/SP",
+      "primaryColor": "#D4AF37",
+      "planId": "professional",
+      "status": "active",
+      "ownerId": "u1",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "username": "admin",
+      "name": "Administrador Titular",
+      "email": "admin@atelie.com",
+      "password": "scrypt:ec8dff9a48919f26ccedbbe81693647c:4bfa4b399f6108312fcc969d4e33ff3dbf26e47ae027e3249d7833a58c31e387b248eb1b33c7f4950abeb44a8eceb4c65dbe63c5105357fe7babb61f4976df71",
+      "role": "ADMIN",
+      "tenantId": "tenant_atelie_sagrado",
+      "photo": "",
+      "preferences": {
+        "theme": "light",
+        "language": "pt-BR"
+      },
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "ateliers": [
+    {
+      "id": "atl_matriz",
+      "organizationId": "tenant_atelie_sagrado",
+      "name": "Bancada Central de Montagem",
+      "code": "ATL-01",
+      "operatorIds": ["u1"],
+      "isActive": true,
+      "notes": "Unidade principal de confecção",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "clients": [],
+  "inventory": [],
+  "stockMovements": [],
+  "products": [],
+  "quotes": [],
+  "orders": [],
+  "productionTasks": [],
+  "transactions": [],
+  "payables": [],
+  "receivables": [],
+  "paymentCharges": [],
+  "agendaActivities": [],
+  "auditLogs": [],
+  "notifications": [],
+  "paymentConfig": {
+    "enabled": false,
+    "gateway": "pix_bacen",
+    "pixKey": "pix@ateliesagrado.com.br",
+    "autoReconcile": true,
+    "sandbox": true
+  }
+}
